@@ -4,7 +4,7 @@ U nastavku se nalaze objašnjene forme aplikacije "Alexandria". Kroz ovaj dokume
 
 Prilikom pokretanja aplikacije otvara se forma na kojoj možemo unijeti svoje korisničko ime i lozinku i onda pritiskom na gumb "Prijavi se" aplikacija provjerava ispravnost. Ukoliko su podaci neispravni, iskače skočni prozor "Prijava neuspješna".
 
-![Forma Prijava](https://github.com/Alexandria/blob/master/Documentation/FormLogin.png)
+![Forma Prijava](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormLogin.png)
 
 # 3. Početna stranica
 
