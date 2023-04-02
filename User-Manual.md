@@ -1,22 +1,24 @@
-# 1. Uvod
-U nastavku se nalaze objašnjene forme aplikacije "Alexandria". Kroz ovaj dokument ćemo nastojati objasniti funkcionalnosti elemenata svake forme i time dodatno olakšati već prilično intuitivno korištenje sučelja aplikacije.
-# 2. Prijava
+# 1. Introduction
 
-Prilikom pokretanja aplikacije otvara se forma na kojoj možemo unijeti svoje korisničko ime i lozinku i onda pritiskom na gumb "Prijavi se" aplikacija provjerava ispravnost. Ukoliko su podaci neispravni, iskače skočni prozor "Prijava neuspješna".
+This manual consists of forms explanations of the "Alexandria" application. Through this document, we will try to explain the functionality of the elements of each form and thus further facilitate the already quite intuitive use of the application interface.
 
-![Forma Prijava](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormLogin.png)
+# 2. Login
 
-# 3. Početna stranica
+When starting the application, a form opens where we can enter our username and password, and then by pressing the "Log in" button, the application goes through input authentication and authorization. If the data is invalid, the "Login failed" pop-up window pops up.
 
-Glavni izbornik naše aplikacije. Pritiskom na gumb "Odjava" korisnik se vraća na formu za prijavu. Pritiskom na preostale tipke otvaraju se forme koje ćemo u nastavku objasniti. <br>
+![Login Form](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormLogin.png)
 
-![Forma Početna stranica](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormMain.png)
+# 3. Homepage
 
-# 4. Knjižne građe <br>
+Application homepage. By pressing the "Log out" button, the user returns to the login form. Pressing the remaining buttons opens the forms that are explained in the text below. <br>
 
-Na ovoj stranici aplikacije imamo evidenciju svih knjiga, opcije dodavanja novih, razduživanja postojećih knjižnih građi, evidencija svih primki i otpremnica kao i mogućnosti dodavanja autora i kategorije (ukoliko su nam potrebni kod kreiranja nove knjižne građe).
+![Homepage Form](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormMain.png)
 
-![Forma Knjižne građe](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormLiteratures.png)
+# 4. Literatures <br>
+
+On this page of the application, we have records of all literature, options for adding new ones, withdrawing existing literature, records of all pickings, as well as the possibility of adding authors and categories (if we need them when adding new literature).
+
+![Literatures Form](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormLiteratures.png)
 
 # 5. Dodaj knjižnu građu <br>
 
@@ -78,14 +80,14 @@ Forma na kojoj su informacije o zakasninama i na na kojoj pritiskom na gumb _Upo
 
 ![Forma Zakasnine](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormLateLoansList.png)
 
-# 15. Računi <br>
+# 15. Receipts<br>
 
-Na ovoj formi vidio sve izdane račune, uključujući zaposlenika koji je izdao račun, korisnika za koga je namijenjen račun i cijenu njegove zakasnine.
+On this form, we can see all issued receipts, including the employee who issued the receipt, the user for whom the receipt is issued and the cost of his late literature return.
 
-![Forma Računi](https://github.com/tskobic/Alexandriablob/master/Documentation/FormReceipts.png)
+![Receipts Form](https://github.com/tskobic/Alexandriablob/master/Documentation/FormReceipts.png)
 
-# 16. Statistika <br>
+# 16. Statistics <br>
 
-Grafički prikaz broja posudba po članovima, broja posudbi po knjigama i broja posudbi po autorima.
+Graphic display of the number of loans per member, the number of loans per literature and the number of loans per author.
 
-![Forma Statistika](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormStatistics.png)
+![Statistics Form](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormStatistics.png)
