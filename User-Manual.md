@@ -20,47 +20,49 @@ On this page of the application, we have records of all literature, options for 
 
 ![Literatures Form](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormLiteratures.png)
 
-# 5. Dodaj knjižnu građu <br>
+# 5. Add literature <br>
 
 Forma za dodavanje nove knjižne građe gdje dodajemo njen naziv, autora i kategoriju i kada je dodamo ona se nalazi u listi primki unutar koje možemo dodati više knjižnih građi unutar jedne primke.
 
-![Forma Primka](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormPickingIn.png)
+The form for adding new literature, where we enter the name, author and category. One picking in can have multiple picking in items, meaning we can add multiple literature to one picking in.
 
-# 6. Dodaj autora <br>
+![Picking In Form](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormPickingIn.png)
 
-Na ovoj formi dodajemo ime i prezime autora.
+# 6. Add author <br>
 
-![Forma Dodaj autora](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormAddAuthor.png)
+On this form, we can add a new author.
 
-# 7. Dodaj kategoriju <br>
+![Add Author Form](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormAddAuthor.png)
 
-Ovdje unosimo naziv kategorije i kratki opis iste.
+# 7. Add category<br>
 
-![Forma Dodaj kategoriju](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormAddCategory.png)
+On this form, we can add a new literature category.
 
-# 8. Primke i otpremnice <br>
+![Add Category Form](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormAddCategory.png)
 
-Forma na kojoj možemo vidjeti sve primke i njihove stavke, kao i sve otpremnice.
+# 8. Pickings <br>
 
-![Forma Primke i otpremnice](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormPickings.png)
+The form on which we can see all picking ins and their items, as well as all picking outs.
 
-# 9. Korisnici <br>
+![Pickings Form](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormPickings.png)
 
-Forma za uređivanje korisnika i članarina, na kojoj vidimo i njihove elemente u obliku popisa. Pritiskom na tipke _Aktiviraj/Deaktiviraj_ i _Obriši korisnika_ odmah vidimo promjene, dok _Kreiraj članarinu_ i _Kreiraj korisnika_ otvara za to predviđene forme.
+# 9. Users <br>
 
-![Forma Korisnici](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormUsers.png)
+Form for editing users and memberships, where we also see all users and memberships in the form of a list. By pressing the buttons _Activate/Deactivate_ and _Delete user_, we immediately see the changes, while _Create membership_ and _Create user_ open the appropriate forms.
 
-# 10. Kreiraj korisnika <br>
+![Users Form](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormUsers.png)
 
-Ovdje unosimo informacije o novom korisniku i dodjeljujemo mu ulogu.
+# 10. Create user <br>
 
-![Forma Novi korisnik](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormCreateUser.png)
+Form for creating a new user.
 
-# 11. Kreiraj članarinu <br>
+![Create User Form](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormCreateUser.png)
 
-U padajućem izborniku biramo željenog korisnika i pritiskom na _Kreiraj_ u bazu se dodaje članarina za tog korisnika u trajanju od jedne godine.
+# 11. Create membership <br>
+
+In the drop-down menu, we select the user and by pressing _Create_, the membership for that user is added to the database for the duration of one year.
  
-![Forma Kreiraj članarinu](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormCreateMembership.png)
+![Create Membership Form](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormCreateMembership.png)
 
 # 12. Loans<br>
 
