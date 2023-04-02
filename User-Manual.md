@@ -1,6 +1,6 @@
 # 1. Introduction
 
-This manual consists of forms explanations of the "Alexandria" application. Through this document, we will try to explain the functionality of the elements of each form and thus further facilitate the already quite intuitive use of the application interface.
+This manual consists of forms explanations of the "Alexandria" application. Through this manual, we will try to explain the functionality of the elements of each form and thus further facilitate the already quite intuitive use of the application interface.
 
 # 2. Login
 
