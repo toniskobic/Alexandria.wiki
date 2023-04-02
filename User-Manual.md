@@ -62,23 +62,23 @@ U padajućem izborniku biramo željenog korisnika i pritiskom na _Kreiraj_ u baz
  
 ![Forma Kreiraj članarinu](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormCreateMembership.png)
 
-# 12. Posudbe <br>
+# 12. Loans<br>
 
-Vidimo popis svih posudbi i možemo kreirati novu, vratiti aktivnu, prikazati sve zakasnine i vidjeti izdane račune.
+This form enables us to se a list of all loans and can create a new one, return an active one, display all late loans and see issued receipts.
 
-![Forma Posudbe](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormLoans.png)
+![Loans Form](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormLoans.png)
 
-# 13. Nova posudba <br>
+# 13. New loan <br>
 
-Ovdje možemo posuditi korisniku knjižnu građu na način da odaberemo iz listi korisnika i knjižnu građu ili skeniranjem QR koda.
+Here we can loan literature to the member by selecting the literature and user from the list. Instead of selecting the member from the list, we can scan the QR code from his membership card.
 
-![Forma Posudbe](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormNewLoan.png)
+![New Loan Fomr](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormNewLoan.png)
 
 # 14. Late loans<br>
 
-Forma na kojoj su informacije o zakasninama i na na kojoj pritiskom na gumb _Upozori korisnika_ odabranom korisniku šaljemo mail da ima nepodmirena dugovanja.
+Form which shows information about late loans and on which, by pressing the button _Notify user_, email is send to the selected user that he has unpaid late loan. Before being able to send an email, you need to provide your SMTP server and email credentials in the app config file.
 
-![Forma Zakasnine](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormLateLoansList.png)
+![Late Loans Form](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormLateLoansList.png)
 
 # 15. Receipts<br>
 
