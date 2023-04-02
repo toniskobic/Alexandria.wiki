@@ -22,8 +22,6 @@ On this page of the application, we have records of all literature, options for 
 
 # 5. Add literature <br>
 
-Forma za dodavanje nove knjižne građe gdje dodajemo njen naziv, autora i kategoriju i kada je dodamo ona se nalazi u listi primki unutar koje možemo dodati više knjižnih građi unutar jedne primke.
-
 The form for adding new literature, where we enter the name, author and category. One picking in can have multiple picking in items, meaning we can add multiple literature to one picking in.
 
 ![Picking In Form](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormPickingIn.png)
