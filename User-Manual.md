@@ -74,7 +74,7 @@ Ovdje možemo posuditi korisniku knjižnu građu na način da odaberemo iz listi
 
 ![Forma Posudbe](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormNewLoan.png)
 
-# 14. Zakasnine <br>
+# 14. Late loans<br>
 
 Forma na kojoj su informacije o zakasninama i na na kojoj pritiskom na gumb _Upozori korisnika_ odabranom korisniku šaljemo mail da ima nepodmirena dugovanja.
 
@@ -84,7 +84,7 @@ Forma na kojoj su informacije o zakasninama i na na kojoj pritiskom na gumb _Upo
 
 On this form, we can see all issued receipts, including the employee who issued the receipt, the user for whom the receipt is issued and the cost of his late literature return.
 
-![Receipts Form](https://github.com/tskobic/Alexandriablob/master/Documentation/FormReceipts.png)
+![Receipts Form](https://github.com/tskobic/Alexandria/blob/master/Documentation/FormReceipts.png)
 
 # 16. Statistics <br>
 
