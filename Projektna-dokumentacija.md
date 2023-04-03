@@ -12,7 +12,7 @@ Za izradu terminskog plana projekta korišten je alat Microsoft Project Professi
 Također je izrađen i prikladni [gantogram](https://camo.githubusercontent.com/17d1beaaf2ed803696e9cc6e5ca87f0bcd96845538b500d822852cfc732002f7/68747470733a2f2f692e696d6775722e636f6d2f55614b703541482e706e67).
 
 ## Zaduženja članova tima
-Kao što je već navedeno članovi ovog tima su: Toni Škobić, Luka Bojka i Petar Šiljeg. Toni kao vođa tima koordinira zaduženja ostatka tima, i provjerava kvalitetu odrađenih zadataka. Podjela specifikacija se može vidjeti [ovdje](https://github.com/foivz/pi21-tskobic-lbojka-piljeg#readme).
+Kao što je već navedeno članovi ovog tima su: Toni Škobić, Luka Bojka i Petar Šiljeg. Toni kao vođa tima koordinira zaduženja ostatka tima, i provjerava kvalitetu odrađenih zadataka. Podjela specifikacija se može vidjeti [ovdje](https://github.com/tskobic/Alexandria#readme).
 
 ## Izračun troškova
 [Troškove projekta](https://camo.githubusercontent.com/2df37a506f05f8dc9f9c4427cdf7f03c69c13b56befe499e0d7d40a1cf5f6dcb/68747470733a2f2f692e696d6775722e636f6d2f45584f794f42542e6a7067) smo izračunali u MS Projectu pomoću _Cost_ funkcije. U priloženoj slici su prikazani troškovi svakog zadatka, i također troškovi cijelog projekta. 
