@@ -83,68 +83,68 @@ Svaku rezervaciju člana knjižnice za posudbu knjige zaposlenik treba evidentir
 
 Programsko rješenje aplikacije za rad knjižnice, odnosno dizajn i unutarnja logika komponenata će biti prikazana od visoke razine apstrakcije prema nižoj. Sljedeća slika prikazuje arhitekturu zahtijevanog sustava koji je prikazan dijagramom visoke razine apstrakcije. Aplikacija je stalno u komunikaciji s bazom podataka sustava i vanjskim servisom koji omogućuje da član kod zaposlenika kreditnom karticom plati eventualnu zakasninu.
 
-![Arhitektura sustava](https://github.com/tskobic/Alexandria/blob/main/Documentation/Arhitektura%20sustava.png)
+![Arhitektura sustava](https://github.com/toniskobic/Alexandria/blob/main/Documentation/Arhitektura%20sustava.png)
 
 ## 2.6 Dijagrami
 
 ### 2.6.1.Dijagram slučajeva korištenja
 Po prijašnje navedenim specifikacijama koje će biti implementirane u ovom projektu, napravljen je slučaj korištenja za dvije vrste korisnika: zaposlenik/korisnik i administrator. <br>
-![Dijagram slučajeva korištenja](https://github.com/tskobic/Alexandria/blob/main/Documentation/UseCase1.png)
+![Dijagram slučajeva korištenja](https://github.com/toniskobic/Alexandria/blob/main/Documentation/UseCase1.png)
 
 
 ### 2.6.2.Dijagrami klasa
 U nastavku se slijede dijagrami klasa za nekoliko funkcionalnosti aplikacije.
 #### 2.6.2.1 Dijagram klasa 1
-![Dijagram klasa 1](https://github.com/tskobic/Alexandria/blob/main/Documentation/Dijagram_klasa_1.png)
+![Dijagram klasa 1](https://github.com/toniskobic/Alexandria/blob/main/Documentation/Dijagram_klasa_1.png)
 
 #### 2.6.2.2 Dijagram klasa 2
-![Dijagram klasa 2](https://github.com/tskobic/Alexandria/blob/main/Documentation/Dijagram_klasa_2.png)
+![Dijagram klasa 2](https://github.com/toniskobic/Alexandria/blob/main/Documentation/Dijagram_klasa_2.png)
 
 #### 2.6.2.3 Dijagram klasa 3
-![Dijagram klasa 3](https://github.com/tskobic/Alexandria/blob/main/Documentation/Dijagram_klasa_3.png)
+![Dijagram klasa 3](https://github.com/toniskobic/Alexandria/blob/main/Documentation/Dijagram_klasa_3.png)
 
 #### 2.6.2.4 Dijagram klasa 4
-![Dijagram klasa 4](https://github.com/tskobic/Alexandria/blob/main/Documentation/Dijagram_klasa_4.png)
+![Dijagram klasa 4](https://github.com/toniskobic/Alexandria/blob/main/Documentation/Dijagram_klasa_4.png)
 
 #### 2.6.2.5 Dijagram klasa 5
-![Dijagram klasa 6](https://github.com/tskobic/Alexandria/blob/main/Documentation/Dijagram_klasa_6.png)
+![Dijagram klasa 6](https://github.com/toniskobic/Alexandria/blob/main/Documentation/Dijagram_klasa_6.png)
 
 #### 2.6.2.6 Dijagram klasa 6
-![Dijagram klasa 7](https://github.com/tskobic/Alexandria/blob/main/Documentation/Dijagram_klasa_7.png)
+![Dijagram klasa 7](https://github.com/toniskobic/Alexandria/blob/main/Documentation/Dijagram_klasa_7.png)
 
 #### 2.6.2.7 Dijagram klasa 7
-![Dijagram klasa 8](https://github.com/tskobic/Alexandria/blob/main/Documentation/Dijagram_klasa_8.png)
+![Dijagram klasa 8](https://github.com/toniskobic/Alexandria/blob/main/Documentation/Dijagram_klasa_8.png)
 
 ### 2.6.3.Dijagrami aktivnosti
 #### 2.6.3.1 Dijagram aktivnosti 1
 
 Dijagram prikazuje prijavu u aplikaciju Alexandria.
 
-![Dijagram aktivnosti 1](https://github.com/tskobic/Alexandria/blob/main/Documentation/DijagramAktivnosti1.png)
+![Dijagram aktivnosti 1](https://github.com/toniskobic/Alexandria/blob/main/Documentation/DijagramAktivnosti1.png)
 
 #### 2.6.3.2 Dijagram aktivnosti 2
 
 Ovaj dijagram prikazuje kako funkcionira kreiranje članarine za registrirane korisnike.
 
-![Dijagram aktivnosti 2](https://github.com/tskobic/Alexandria/blob/main/Documentation/DijagramAktivnosti2.png)
+![Dijagram aktivnosti 2](https://github.com/toniskobic/Alexandria/blob/main/Documentation/DijagramAktivnosti2.png)
 
 #### 2.6.3.3 Dijagram aktivnosti 3
 
 Na sljedećoj slici je prikazan dijagram aktivnosti za formu korisnici, na kojoj imamo razne operacije poput aktivacije/deaktivacije, brisanja i kreiranja novog korisnika
 
-![Dijagram aktivnosti 3](https://github.com/tskobic/Alexandria/blob/main/Documentation/DijagramAktivnosti3.png)
+![Dijagram aktivnosti 3](https://github.com/toniskobic/Alexandria/blob/main/Documentation/DijagramAktivnosti3.png)
 
 #### 2.6.3.4 Dijagram aktivnosti 4
 
 Dijagram prikazuje formu Zakasnine i objašnjava kako možemo poslati obavijest preko mail adrese odabranom korisniku koji ima nepodmirenu zakasninu.
 
-![Dijagram aktivnosti 4](https://github.com/tskobic/Alexandria/blob/main/Documentation/DijagramAktivnosti4.png)
+![Dijagram aktivnosti 4](https://github.com/toniskobic/Alexandria/blob/main/Documentation/DijagramAktivnosti4.png)
 
 #### 2.6.3.5 Dijagram aktivnosti 5
 
 Na ovom dijagramu smo prikazali formu knjižne građe i aktivnosti dodavanja nove knjižne građe kao i razduživanja iste.
 
-![Dijagram aktivnosti 5](https://github.com/tskobic/Alexandria/blob/main/Documentation/DijagramAktivnosti5.png)
+![Dijagram aktivnosti 5](https://github.com/toniskobic/Alexandria/blob/main/Documentation/DijagramAktivnosti5.png)
 
 
 ### 2.6.4.Dijagrami slijeda
@@ -152,19 +152,19 @@ Na ovom dijagramu smo prikazali formu knjižne građe i aktivnosti dodavanja nov
 
 Ovaj dijagram prikazuje slijed događaja kod prijave u aplikaciju Alexandria.
 
-![Dijagram slijeda 1](https://github.com/tskobic/Alexandria/blob/main/Documentation/DijagramSlijeda1.png)
+![Dijagram slijeda 1](https://github.com/toniskobic/Alexandria/blob/main/Documentation/DijagramSlijeda1.png)
 
 #### 2.6.4.2 Dijagram slijeda 2
 
 Na sljedećem dijagramu je prikazana forma knjižne građe zajedno sa slijedom događaja gdje možemo dodati autora, kategoriju ili potpuno novu knjižnu građu.
 
-![Dijagram slijeda 2](https://github.com/tskobic/Alexandria/blob/main/Documentation/DijagramSlijeda2.png)
+![Dijagram slijeda 2](https://github.com/toniskobic/Alexandria/blob/main/Documentation/DijagramSlijeda2.png)
 
 
 ## 2.7 ERA model
 
 U nastavku je prikazana slika ERA modela naše aplikacije "Alexandria", koja je napravljena u alatu [Visual Paradigm Online](https://online.visual-paradigm.com/).
 
-![ERA model](https://github.com/tskobic/Alexandria/blob/main/Documentation/ERA_model_Alexandria.png)
+![ERA model](https://github.com/toniskobic/Alexandria/blob/main/Documentation/ERA_model_Alexandria.png)
 
 Ovaj ERA model ima 13 tablica: _PickingOut_, _Literature_, _PickingInItem_, _PickingIn_, _Author_, _Category_, _LoanItem_, _Loan_, _ReceiptItem_, _Receipt_, _User_, _Role_ i _Membership_. Tablica _User_ Sadrži sve korisnike naše aplikacije, od korisnika do administratora. Sadrži elemente UserName i Password, koji su nam važni prilikom prijave u sustav. Razina autorizacije u aplikaciji je pohranjena u tablici _Role_. _Membership_ tablica dohvaća ID korisnika i u njoj se nalaze svi oni korisnici koji su se učlanili zajedno s datumom početka i kraja članarine. Tablica _Literature_ sadrži sve knjižne građe u dostupne u našoj aplikaciji i sadrži vanjske ključeve Author_id i Category_id, koji su veza na tablice _Author_ i _Category_. Pomoću tablice _PickingIn_ pohranjujemo datum unosa knjižne građe dok uz pomoć pomoćne tablice _PickInItem_ omogućavamo unos više elemenata u bazu na isti datum. Pomoću tablice _PickingOut_ pohranjujemo datum i opis razduživanja knjižne građe. Korisnik može posuditi više knjižnih građi, zahvaljujući tablicama _Loan_ i _LoanItem_, te nakon što je vratio posudbu zaposlenik mu ispisuje račun s informacijama koje također pohranjujemo u tablicama _Receipt_ i _ReceiptItem_.
